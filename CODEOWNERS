@@ -1,0 +1,16 @@
+# Club website ownership
+# Team handles require a GitHub organization or team setup.
+# Replace @wyyq-ljy with team handles, such as @your-org/club-leads,
+# when this repository is moved to an organization.
+
+* @wyyq-ljy
+
+# Documentation and event pages
+/docs/ @wyyq-ljy
+/events/ @wyyq-ljy
+
+# Application code
+/src/ @wyyq-ljy
+
+# GitHub configuration
+/.github/ @wyyq-ljy
